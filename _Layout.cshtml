@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <title>@ViewData["Title"] - Blood Donation Management System</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebApplication4.styles.css" asp-append-version="true" />
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+
+</head>
+
+<body style="background-color:#f8f9fa;">
+
+    
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-danger shadow">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand fw-bold"
+                   asp-controller="Home"
+                   asp-action="Index">
+
+                    <i class="fas fa-heartbeat"></i>
+                    Blood Donation Management System
+
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="navbarContent">
+
+                    <ul class="navbar-nav me-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Index">
+
+                                <i class="fas fa-home"></i>
+                                Home
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Dashboard"
+                               asp-action="Index">
+
+                                <i class="fas fa-chart-line"></i>
+                                Dashboard
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Donors"
+                               asp-action="Index">
+
+                                <i class="fas fa-users"></i>
+                                Donors
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="BloodRequests"
+                               asp-action="Index">
+
+                                <i class="fas fa-tint"></i>
+                                Blood Requests
+
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <span class="navbar-text text-white">
+
+                        <i class="fas fa-user-shield"></i>
+                        Blood Bank Portal
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <div class="container mt-4">
+
+        <main role="main">
+
+            @RenderBody()
+
+        </main>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center mt-5 p-3">
+
+        <div class="container">
+
+            <p class="mb-0">
+                © 2026 Blood Donation Management System
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+
+</body>
+
+</html>
